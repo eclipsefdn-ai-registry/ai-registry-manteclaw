@@ -1,0 +1,14 @@
+{
+  "serverId": "io.github.manteclaw/manteclaw-mcp-lite",
+  "date": "2026-12-30",
+  "version": "1.1.6",
+  "selfPublished": true,
+  "metadata": {
+    "name": "Manteclaw MCP Lite",
+    "description": "100 free MCP tools for crypto data lookups (token prices, DEX pairs, wallet and chain data, ENS and more). Streamable HTTP, no auth, no API key."
+  },
+  "config": {
+    "type": "streamable-http",
+    "url": "https://manteclaw-mcp-lite.fly.dev/mcp"
+  }
+}

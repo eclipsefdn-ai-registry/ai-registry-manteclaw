@@ -1,7 +1,7 @@
 {
   "id": "manteclaw",
   "name": "Manteclaw",
-  "description": "Pay-per-call x402 data catalogs and free MCP discovery tools for Base, Solana, XRPL, Cardano and Polygon",
+  "description": "Manteclaw — x402 agent APIs (1,100+ paid endpoints across Base, Solana, XRPL, Cardano, Polygon) with signed receipts, plus 100 free MCP tools.",
   "website": "https://manteclaw-x402.fly.dev",
-  "color": "#00d4ff"
+  "color": "#5c3df5"
 }
